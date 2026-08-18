@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update Docs"
+  short_description: "장 완료 시 저장소 문서를 동기화하고 변경을 커밋합니다"
+  default_prompt: "Use $update-docs to reconcile repository documentation for the completed chapter and commit only the documentation changes."
