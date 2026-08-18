@@ -1,0 +1,68 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+application_default_credentials.json
+service-account*.json
+credentials*.json
+.docker/config.json
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.cache/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Kubernetes and Helm secrets
+*.secret.yaml
+*.secret.yml
+secrets.yaml
+secrets.yml
+charts/*.tgz
+
+# Node.js
+node_modules/
+dist/
+coverage/
+.npm/
+.pnpm-store/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Go
+bin/
+*.test
+coverage.out
