@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: notiflex-api
+  namespace: argocd
+  labels:
+    app.kubernetes.io/part-of: notiflex
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/kdj1546/notiflex-platform.git
+    targetRevision: main
+    path: kubernetes/overlays/dev
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: notiflex
+  syncPolicy:
+    automated:
+      selfHeal: true
+      prune: false
+    syncOptions:
+      - CreateNamespace=false
+      - PruneLast=true
